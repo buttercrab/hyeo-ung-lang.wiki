@@ -1,6 +1,25 @@
-We will add other method to install, but use below for now.
-It will download and build current master branch.
+One of these commands **must** be executed; or install [latest version](https://github.com/buttercrab/hyeo-ung-lang/releases/latest).
 
-```bash
-curl "https://raw.githubusercontent.com/buttercrab/hyeo-ung-lang/master/install_hyeong.sh" | /bin/bash
+## Build from source
+
+1. Windows
+```cmd
+curl "https://raw.githubusercontent.com/buttercrab/hyeo-ung-lang/master/install_hyeong.cmd" | cmd
+```
+
+2. Mac, Linux
+```shell script
+bash <(curl "https://raw.githubusercontent.com/buttercrab/hyeo-ung-lang/master/install_hyeong.sh")
+```
+
+## Install without build (don't install binary)
+
+1. Windows
+```cmd
+curl "https://raw.githubusercontent.com/buttercrab/hyeo-ung-lang/master/install_without_build.cmd" | cmd
+```
+
+2. Mac, Linux
+```shell script
+bash <(curl "https://raw.githubusercontent.com/buttercrab/hyeo-ung-lang/master/install_without_build.sh")
 ```
