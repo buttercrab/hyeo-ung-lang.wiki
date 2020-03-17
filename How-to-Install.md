@@ -1,5 +1,3 @@
-One of these commands **must** be executed; or install [latest version](https://github.com/buttercrab/hyeo-ung-lang/releases/latest).
-
 ## Homebrew
 
 ```shell script
