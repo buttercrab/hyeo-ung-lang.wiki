@@ -7,6 +7,8 @@ hyeong install
 
 ## Build from source
 
+Followings doesn't need to execute `hyeong install`
+
 1. Windows
 ```cmd
 curl "https://raw.githubusercontent.com/buttercrab/hyeo-ung-lang/master/install_hyeong.cmd" | cmd
