@@ -1,6 +1,6 @@
 This tool contains all the tools for developing in hyeo-ung programming language.
 
-# `hyeong build FILE.hyeong`
+## `hyeong build FILE.hyeong`
 
 ```
 hyeong-build
@@ -23,11 +23,11 @@ ARGS:
 
 Builds FILE into binary (or exe). Extension of `FILE` has to be `.hyeong`.
 
-## How it works?
+### How it works?
 
 It makes rust code with hyeong code. Then, it compiles with cargo to make binary.
 
-# `hyeong check FILE.hyeong`
+## `hyeong check FILE.hyeong`
 
 ```
 hyeong-check
@@ -46,7 +46,7 @@ ARGS:
 
 This parses the code of `FILE` and prints the result in better format. This feature can be used in checking typos.
 
-# `hyeong debug FILE.hyeong`
+## `hyeong debug FILE.hyeong`
 
 ```
 hyeong-debug
@@ -81,7 +81,7 @@ run(r)         run until breakpoint
 
 These are the features for the debugger. It can be used as typing one of the commands above. All of the commands have shorten way to type except exit. Hope you use well!
 
-# `hyeong run FILE.hyeong`
+## `hyeong run FILE.hyeong`
 
 ```
 hyeong-run
@@ -103,11 +103,11 @@ ARGS:
 
 This runs the hyeong code directly. It can be used when you don't want to make binary.
 
-# `hyeong` (interpreter)
+## `hyeong` (interpreter)
 
 This is the hyeong interpreter. It would print stdout and stderr separately for you.
 
-# `hyeong install` and `hyeong uninstall`
+## `hyeong install` and `hyeong uninstall`
 
 This installs (or make cargo dir) to fully operate `build` command. `build` would build the cargo project with pre-made dir. If you don't want to use `build`, you don't have to run these commands.
 
