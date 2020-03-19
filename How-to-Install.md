@@ -1,4 +1,3 @@
-
 ## Prerequisite
 
 **Rust should be installed.**
@@ -9,6 +8,13 @@ If you don't have rust installed, you can install rust by [this](https://www.rus
 
 ```shell script
 brew install buttercrab/tools/hyeong
+hyeong install
+```
+
+## Cargo
+
+```shell script
+cargo install hyeong
 hyeong install
 ```
 
