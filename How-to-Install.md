@@ -1,6 +1,4 @@
 
-# How to install
-
 ## Prerequisite
 
 **Rust should be installed.**
@@ -13,6 +11,14 @@ If you don't have rust installed, you can install rust by [this](https://www.rus
 brew install buttercrab/tools/hyeong
 hyeong install
 ```
+
+## Docker
+
+```shell script
+docker run -it buttercrab/hyeong /bin/bash
+```
+
+Then, `hyeong` to execute.
 
 ## Build from source
 
