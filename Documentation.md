@@ -7,18 +7,21 @@ hyeong-build
 Compiles hyeong code
 
 USAGE:
-    hyeong build [OPTIONS] <input_file>
+    hyeong build [FLAGS] [OPTIONS] <FILE.hyeong>
 
 FLAGS:
     -h, --help       Prints help information
     -V, --version    Prints version information
+        --verbose    verbose output
 
 OPTIONS:
-    -O, --optimize <optimize>    optimize level (0: no optimize, 1: basic optimize, 2: hard optimize [default: 2]
-    -o, --output <output>        binary output file (filename by default)
+        --build-path <build-path>    set temporary build path
+        --color <color>              whether prints color [default: auto]  [possible values: never, auto, always]
+    -O, --optimize <optimize>        optimize level [default: 2]  [possible values: 0, 1, 2]
+    -o, --output <output>            binary output file (filename by default)
 
 ARGS:
-    <input_file>    input file to compile
+    <FILE.hyeong>    input file to compile
 ```
 
 Builds FILE into binary (or exe). Extension of `FILE` has to be `.hyeong`.
@@ -34,14 +37,18 @@ hyeong-check
 Parse your code and check if you are right
 
 USAGE:
-    hyeong check <input_file>
+    hyeong check [FLAGS] [OPTIONS] <FILE.hyeong>
 
 FLAGS:
     -h, --help       Prints help information
     -V, --version    Prints version information
+        --verbose    verbose output
+
+OPTIONS:
+        --color <color>    whether prints color [default: auto]  [possible values: never, auto, always]
 
 ARGS:
-    <input_file>    input file to check
+    <FILE.hyeong>    input file to compile
 ```
 
 This parses the code of `FILE` and prints the result in better format. This feature can be used in checking typos.
@@ -53,17 +60,18 @@ hyeong-debug
 Debug your code command by command
 
 USAGE:
-    hyeong debug [OPTIONS] <input_file>
+    hyeong debug [FLAGS] [OPTIONS] <FILE.hyeong>
 
 FLAGS:
     -h, --help       Prints help information
     -V, --version    Prints version information
+        --verbose    verbose output
 
 OPTIONS:
-    -f, --from <from>    place to start debugging from [default: 0]
+        --color <color>    whether prints color [default: auto]  [possible values: never, auto, always]
 
 ARGS:
-    <input_file>    input file to debug
+    <FILE.hyeong>    input file to compile
 ```
 
 This is the debugger for hyeong. Writing hyeong code is difficult... So, we made a debugger that has huge features. 
@@ -88,17 +96,19 @@ hyeong-run
 Run hyeong code directly
 
 USAGE:
-    hyeong run [OPTIONS] <input_file>
+    hyeong run [FLAGS] [OPTIONS] <FILE.hyeong>
 
 FLAGS:
     -h, --help       Prints help information
     -V, --version    Prints version information
+        --verbose    verbose output
 
 OPTIONS:
-    -O, --optimize <optimize>    optimize level (0: no optimize, 1: basic optimize, 2: hard optimize) [default: 2]
+        --color <color>          whether prints color [default: auto]  [possible values: never, auto, always]
+    -O, --optimize <optimize>    optimize level [default: 2]  [possible values: 0, 1, 2]
 
 ARGS:
-    <input_file>    input file to run
+    <FILE.hyeong>    input file to compile
 ```
 
 This runs the hyeong code directly. It can be used when you don't want to make binary.
