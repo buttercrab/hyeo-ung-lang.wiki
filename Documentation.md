@@ -77,14 +77,14 @@ ARGS:
 This is the debugger for hyeong. Writing hyeong code is difficult... So, we made a debugger that has huge features. 
 
 ```
-break(b)       show breakpoints
-break(b) NUM   set/unset breakpoint on NUM
-exit           Exit debugger
-help(h)        Print this
-next(n)        goto next command
-state(s)       print state status
-previous(p)    move to previous state
-run(r)         run until breakpoint
+[b] break       show breakpoints
+[b] break NUM   set/unset breakpoint on NUM
+exit            Exit debugger
+[h] help        Print this
+[n] next        goto next command
+[s] state       print state status
+[p] previous    move to previous state
+[r] run         run until breakpoint
 ```
 
 These are the features for the debugger. It can be used as typing one of the commands above. All of the commands have shorten way to type except exit. Hope you use well!
